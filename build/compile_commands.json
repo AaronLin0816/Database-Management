@@ -1,0 +1,282 @@
+[
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -std=gnu++2a -o CMakeFiles/wsdb.dir/main.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/main.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/main.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/parser",
+  "command": "/usr/bin/g++ -Dparser_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -I/home/lsz/Desktop/NJU_DBPractice/src/parser/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/parser.dir/yacc.tab.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/parser/yacc.tab.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/parser/yacc.tab.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/parser",
+  "command": "/usr/bin/g++ -Dparser_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -I/home/lsz/Desktop/NJU_DBPractice/src/parser/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/parser.dir/lex.yy.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/parser/lex.yy.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/parser/lex.yy.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/parser",
+  "command": "/usr/bin/g++ -Dparser_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -I/home/lsz/Desktop/NJU_DBPractice/src/parser/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/parser.dir/ast.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/parser/ast.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/parser/ast.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/parser",
+  "command": "/usr/bin/g++ -Dparser_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -I/home/lsz/Desktop/NJU_DBPractice/src/parser/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/parser.dir/parser.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/parser/parser.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/parser/parser.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/plan",
+  "command": "/usr/bin/g++ -Dplanner_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/planner.dir/planner.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/plan/planner.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/plan/planner.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/optimizer",
+  "command": "/usr/bin/g++ -Doptimizer_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/optimizer.dir/optimizer.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/optimizer/optimizer.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/optimizer/optimizer.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_ddl.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_ddl.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_ddl.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_delete.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_delete.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_delete.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_seqscan.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_seqscan.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_seqscan.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_idxscan.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_idxscan.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_idxscan.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_insert.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_insert.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_insert.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_filter.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_filter.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_filter.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_projection.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_projection.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_projection.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_update.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_update.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_update.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_join.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_join.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_join.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_join_nestedloop.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_join_nestedloop.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_join_nestedloop.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_join_sortmerge.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_join_sortmerge.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_join_sortmerge.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_aggregate.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_aggregate.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_aggregate.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_sort.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_sort.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_sort.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/execution",
+  "command": "/usr/bin/g++ -Dexecution_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/execution.dir/executor_limit.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/execution/executor_limit.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/execution/executor_limit.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/storage/buffer",
+  "command": "/usr/bin/g++ -Dstorage_buffer_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/storage_buffer.dir/buffer_pool_manager.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/storage/buffer/buffer_pool_manager.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/storage/buffer/buffer_pool_manager.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/storage/buffer",
+  "command": "/usr/bin/g++ -Dstorage_buffer_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/storage_buffer.dir/replacer/lru_replacer.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/storage/buffer/replacer/lru_replacer.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/storage/buffer/replacer/lru_replacer.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/storage/buffer",
+  "command": "/usr/bin/g++ -Dstorage_buffer_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/storage_buffer.dir/replacer/lru_k_replacer.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/storage/buffer/replacer/lru_k_replacer.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/storage/buffer/replacer/lru_k_replacer.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/storage/buffer",
+  "command": "/usr/bin/g++ -Dstorage_buffer_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/storage_buffer.dir/replacer/replacer.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/storage/buffer/replacer/replacer.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/storage/buffer/replacer/replacer.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/storage/disk",
+  "command": "/usr/bin/g++ -Dstorage_disk_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/storage_disk.dir/disk_manager.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/storage/disk/disk_manager.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/storage/disk/disk_manager.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/storage/index",
+  "command": "/usr/bin/g++ -Dstorage_index_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/storage_index.dir/index_abstract.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/storage/index/index_abstract.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/storage/index/index_abstract.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/storage/index",
+  "command": "/usr/bin/g++ -Dstorage_index_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/storage_index.dir/index_bp_tree.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/storage/index/index_bp_tree.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/storage/index/index_bp_tree.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/storage/index",
+  "command": "/usr/bin/g++ -Dstorage_index_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/storage_index.dir/index_hash.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/storage/index/index_hash.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/storage/index/index_hash.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/system",
+  "command": "/usr/bin/g++ -Dsystem_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/system.dir/system.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/system/system.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/system/system.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/system/handle",
+  "command": "/usr/bin/g++ -Dsystem_handle_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/system_handle.dir/record_handle.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/system/handle/record_handle.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/system/handle/record_handle.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/system/handle",
+  "command": "/usr/bin/g++ -Dsystem_handle_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/system_handle.dir/page_handle.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/system/handle/page_handle.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/system/handle/page_handle.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/system/handle",
+  "command": "/usr/bin/g++ -Dsystem_handle_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/system_handle.dir/table_handle.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/system/handle/table_handle.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/system/handle/table_handle.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/system/handle",
+  "command": "/usr/bin/g++ -Dsystem_handle_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/system_handle.dir/index_handle.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/system/handle/index_handle.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/system/handle/index_handle.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/system/handle",
+  "command": "/usr/bin/g++ -Dsystem_handle_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/system_handle.dir/database_handle.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/system/handle/database_handle.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/system/handle/database_handle.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/system/table",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -std=gnu++2a -o CMakeFiles/system_table.dir/table_manager.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/system/table/table_manager.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/system/table/table_manager.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/system/index",
+  "command": "/usr/bin/g++ -Dsystem_index_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/system_index.dir/index_manager.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/system/index/index_manager.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/system/index/index_manager.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/expr",
+  "command": "/usr/bin/g++ -Dexpr_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/expr.dir/condition_expr.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/expr/condition_expr.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/expr/condition_expr.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/net",
+  "command": "/usr/bin/g++ -Dserver_net_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/server_net.dir/net_controller.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/net/net_controller.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/net/net_controller.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/concurrency",
+  "command": "/usr/bin/g++ -Dconcurrency_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/concurrency.dir/lock_manager.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/concurrency/lock_manager.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/concurrency/lock_manager.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/concurrency",
+  "command": "/usr/bin/g++ -Dconcurrency_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/concurrency.dir/txn_manager.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/concurrency/txn_manager.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/concurrency/txn_manager.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/log",
+  "command": "/usr/bin/g++ -Dlog_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/log.dir/log_manager.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/log/log_manager.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/log/log_manager.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/src/log",
+  "command": "/usr/bin/g++ -Dlog_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/log.dir/recovery.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/src/log/recovery.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/src/log/recovery.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/client",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -std=gnu++2a -o CMakeFiles/client.dir/client.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/client/client.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/client/client.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/common",
+  "command": "/usr/bin/g++ -Dcommon_net_EXPORTS -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -fPIC -std=gnu++2a -o CMakeFiles/common_net.dir/net/net.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/common/net/net.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/common/net/net.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/third_party/googletest/googlemock",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googlemock/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googlemock -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/include -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -std=c++2a -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googlemock/src/gmock-all.cc",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googlemock/src/gmock-all.cc"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/third_party/googletest/googlemock",
+  "command": "/usr/bin/g++  -isystem /home/lsz/Desktop/NJU_DBPractice/src -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googlemock/include -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googlemock -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/include -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -std=c++2a -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googlemock/src/gmock_main.cc",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googlemock/src/gmock_main.cc"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/third_party/googletest/googletest",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -std=c++2a -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/src/gtest-all.cc",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/src/gtest-all.cc"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/third_party/googletest/googletest",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/include -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -std=c++2a -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/src/gtest_main.cc",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/src/gtest_main.cc"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/third_party/fmt",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -std=gnu++2a -o CMakeFiles/fmt.dir/src/format.cc.o -c /home/lsz/Desktop/NJU_DBPractice/third_party/fmt/src/format.cc",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/src/format.cc"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/third_party/fmt",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -std=gnu++2a -o CMakeFiles/fmt.dir/src/os.cc.o -c /home/lsz/Desktop/NJU_DBPractice/third_party/fmt/src/os.cc",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/src/os.cc"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/test",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/googletest -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/include -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -std=gnu++2a -o CMakeFiles/hello_test.dir/hello.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/test/hello.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/test/hello.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/test",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/googletest -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/include -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -std=gnu++2a -o CMakeFiles/replacer_test.dir/storage/replacer_test.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/test/storage/replacer_test.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/test/storage/replacer_test.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/test",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/googletest -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/include -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -std=gnu++2a -o CMakeFiles/buffer_pool_test.dir/storage/buffer_pool_manager_test.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/test/storage/buffer_pool_manager_test.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/test/storage/buffer_pool_manager_test.cpp"
+},
+{
+  "directory": "/home/lsz/Desktop/NJU_DBPractice/build/test",
+  "command": "/usr/bin/g++  -I/home/lsz/Desktop/NJU_DBPractice/src -I/home/lsz/Desktop/NJU_DBPractice/third_party/fmt/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/argparse/include -I/home/lsz/Desktop/NJU_DBPractice/third_party/googletest -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest/include -isystem /home/lsz/Desktop/NJU_DBPractice/third_party/googletest/googletest -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC -std=gnu++2a -o CMakeFiles/table_handle_test.dir/system/table_handle_test.cpp.o -c /home/lsz/Desktop/NJU_DBPractice/test/system/table_handle_test.cpp",
+  "file": "/home/lsz/Desktop/NJU_DBPractice/test/system/table_handle_test.cpp"
+}
+]

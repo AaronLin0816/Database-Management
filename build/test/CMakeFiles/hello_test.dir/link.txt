@@ -1,0 +1,1 @@
+/usr/bin/g++ -Wall -O3 -fPIC -g -Wall -O0 -g -fPIC CMakeFiles/hello_test.dir/hello.cpp.o -o ../bin/hello_test  ../lib/libgtest.a -lpthread 

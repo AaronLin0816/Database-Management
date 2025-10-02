@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20241113-1156-Experimental"
+	Name="(empty)"
+	Generator="ctest-3.16.3"
+	CompilerName=""
+	CompilerVersion=""
+	OSName="Linux"
+	Hostname="ubuntu"
+	OSRelease="5.15.0-125-generic"
+	OSVersion="#135~20.04.1-Ubuntu SMP Mon Oct 7 13:56:22 UTC 2024"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="165"
+	ProcessorCacheSize="12288"
+	NumberOfLogicalCPU="4"
+	NumberOfPhysicalCPU="4"
+	TotalVirtualMemory="923"
+	TotalPhysicalMemory="7357"
+	LogicalProcessorsPerPhysical="1"
+	ProcessorClockFrequency="2592.01"
+	>
+	<Testing>
+		<StartDateTime>Nov 13 03:57 PST</StartDateTime>
+		<StartTestTime>1731499030</StartTestTime>
+		<TestList/>
+		<EndDateTime>Nov 13 03:57 PST</EndDateTime>
+		<EndTestTime>1731499030</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>
